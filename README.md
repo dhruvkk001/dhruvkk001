@@ -22,7 +22,7 @@ I build backend systems that actually get used — and now, systems that think.
 - 🏗️ Architected **Compensation Management Tool** — eliminated 100% manual HR effort for 500+ monthly cycles
 - ⚡ Optimized **15+ SQL Server stored procedures** — reduced execution time by **40%+**
 - 🔗 Integrated HR platform with **Microsoft Teams via Graph API** — 3,000+ employees managing leave without context-switching
-- 🤖 Built **AI-powered HR Policy Assistant** using RAG (Retrieval-Augmented Generation) with Azure OpenAI — 10,000+ employees querying policies via natural language
+
 
 ---
 
